@@ -40,7 +40,7 @@ jobs:
         run: bash ./scripts/prepare-components.sh
 
       - name: Build and publish image
-        uses: blue-build/github-action@v1
+        uses: blue-build/github-action@3a328f18d881fbaeacabc338776775a6c12057a8 # v1
         with:
           working_directory: ./bluebuild
           skip_checkout: true
